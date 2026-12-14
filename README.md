@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-predictive-maintenance-platform) | [README](https://github.com/simoouahbiGHALINOA/eco-predictive-maintenance-platform#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-predictive-maintenance-platform/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## ☁️ Predictive Maintenance Platform
+
+**About 🐳:** Python explainable threshold scoring for 🧩 equipment readings | ECO-SYS
+
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-predictive-maintenance-platform/](https://simoouahbighalinoa.github.io/eco-predictive-maintenance-platform/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍿
+
+🐬 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
